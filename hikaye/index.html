@@ -161,7 +161,7 @@
         if (EXPORT) document.body.classList.add('export');
 
         const PLATFORM = { web: ['fa-globe', 'Web'], desktop: ['fa-desktop', 'Masaüstü'], mobile: ['fa-mobile-screen', 'Mobil'] };
-        const CATEGORY_ICON = { 'Eğitim': 'fa-graduation-cap', 'Okul yönetimi': 'fa-school', 'Spor': 'fa-person-running', 'Oyun': 'fa-gamepad' };
+        const CATEGORY_ICON = { 'Eğitim': 'fa-graduation-cap', 'Okul yönetimi': 'fa-school', 'Spor': 'fa-person-running', 'Finans': 'fa-wallet', 'Haber': 'fa-newspaper', 'Oyun': 'fa-gamepad' };
         const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
         const rel = p => /^https?:/.test(p) ? p : '../' + p;   // apps.js paths are relative to the site root
         const live = APPS.filter(a => a.status === 'active').length;
@@ -194,7 +194,7 @@
             const [picon, plabel] = PLATFORM[app.platform];
             const category = app.category ? `<span class="pill"><i class="fas ${CATEGORY_ICON[app.category] || 'fa-tag'}"></i> ${esc(app.category)}</span>` : '';
             const status = app.status === 'active'
-                ? `<span class="pill live"><i></i>${app.platform === 'mobile' ? "App Store'da" : 'Aktif'}</span>`
+                ? `<span class="pill live"><i></i>${app.platform === 'mobile' || app.appStore ? "App Store'da" : 'Aktif'}</span>`
                 : '<span class="pill soon">Yakında</span>';
             // In exported images a button can't be tapped, so show the address instead
             const address = app.link && (/^https?:/.test(app.link) ? app.link : 'https://yasinyel.com/' + app.link)

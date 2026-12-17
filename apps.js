@@ -2,7 +2,8 @@
 // platform: 'web' | 'desktop' | 'mobile'   status: 'active' | 'soon'
 // image: img/ klasöründeki ekran görüntüsü (yoksa renkli önizleme çizilir)
 // phones: mobil uygulamalar için iki dikey telefon ekran görüntüsü
-// category: 'Eğitim' | 'Okul yönetimi' | 'Spor' | 'Oyun'
+// category: 'Eğitim' | 'Okul yönetimi' | 'Spor' | 'Finans' | 'Haber' | 'Oyun'
+// appStore: App Store bağlantısı (varsa)
 // poster: tam ekran hikaye afişi (hikaye sayfasında tek başına gösterilir)
 const APPS = [
     {
@@ -142,6 +143,21 @@ const APPS = [
         link: 'https://pdfhazirla.com'
     },
     {
+        id: 'breakpoint',
+        category: 'Haber',
+        image: 'img/breakpoint.jpg',
+        name: 'Breakpoint',
+        tagline: 'Haberin kaynak kodu',
+        platform: 'web',
+        status: 'active',
+        color: '#1b1b22',
+        icon: 'fa-newspaper',
+        description: 'Teknoloji şirketlerinin ve kurumların resmî duyurularını toplayıp her gün Türkçe ve İngilizce haber olarak yayımlayan sistem. 144 resmî kanal saat başı taranır, yapay zekâ haberi yazar, editör kontrolü haberi kaynağıyla karşılaştırır. Her haberin altında kaynağı var.',
+        features: ['144 resmî kaynak', 'Türkçe ve İngilizce', 'Her habere kaynak', 'Günün özeti', 'Kategoriler', 'Yapay zekâ ile yazım'],
+        tech: [],
+        link: 'https://breakpointnews.com'
+    },
+    {
         id: 'takip',
         category: 'Eğitim',
         name: 'Öğrenci Takip Sistemi',
@@ -193,6 +209,42 @@ const APPS = [
         features: ['Kilit ekranı sayacı', 'Dynamic Island', 'Widget\'lar', 'Öğretmen modu', 'Türk okulu zil düzenleri', 'QR ile paylaşım'],
         tech: [],
         link: 'teneffus/',
+        linkText: 'Uygulama sayfası'
+    },
+    {
+        id: 'kozu',
+        category: 'Finans',
+        name: 'Kozu',
+        tagline: 'Bugün ne kadar harcayabilirim?',
+        platform: 'mobile',
+        status: 'active',
+        color: '#e0452b',
+        icon: 'fa-wallet',
+        appIcon: 'kozu/ikon.png',
+        phones: ['kozu/kart-1.jpg', 'kozu/kart-2.jpg'],
+        appStore: 'https://apps.apple.com/tr/app/id6835117291',
+        description: 'Maaşına kadar rahat etmen için bugün ne kadar harcayabileceğini tek sayıyla gösterir. Az harcarsan yarınki sayın artar, fazla harcarsan fark kalan günlere yayılır. Taksitler kartının kesim gününe göre doğru aya yazılır; bütçeni eşinle ortak tutabilirsin. Banka şifresi istemez, hesap yok. App Store\'da yayında, Google Play yakında.',
+        features: ['Günlük harcama sayısı', 'Taksitler doğru aya', 'Dönem takvimi', 'Kategori sınırları', 'Ortak bütçe', '8 dil'],
+        tech: [],
+        link: 'kozu/',
+        linkText: 'Uygulama sayfası'
+    },
+    {
+        id: 'footnote',
+        category: 'Eğitim',
+        image: 'footnote/kart.jpg',
+        name: 'Footnote',
+        tagline: 'Ders PDF\'inden çalışma malzemesi',
+        platform: 'desktop',
+        status: 'active',
+        color: '#0f766e',
+        icon: 'fa-layer-group',
+        appIcon: 'footnote/ikon.png',
+        appStore: 'https://apps.apple.com/tr/app/id6836547583',
+        description: 'Ders PDF\'lerini bilgi kartlarına, şıklı sorulara ve çalışma notlarına dönüştürür. Her kart geldiği satıra bağlıdır. Unutmak üzereyken soran aralıklı tekrar, öğretmenler için cevap anahtarlı yaprak test. Mac, iPhone ve iPad için; kartlar cihazda üretilir, PDF\'ler hiçbir sunucuya gönderilmez. Hesap yok, abonelik yok.',
+        features: ['PDF\'ten bilgi kartı', 'Kaynağa bağlı kartlar', 'Aralıklı tekrar', 'Yaprak test', 'iCloud eşzamanlama', 'Hesap yok'],
+        tech: [],
+        link: 'footnote/tr.html',
         linkText: 'Uygulama sayfası'
     },
     {
