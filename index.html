@@ -1,198 +1,219 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yasin Yel — Bilişim Öğretmeni & Yazılım Geliştirici</title>
-    <meta name="description" content="Yasin Yel — okullarda her gün kullanılan yönetim sistemlerini geliştiren Bilişim Teknolojileri Öğretmeni.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link rel="stylesheet" href="site.css">
-    <script>
-        try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
-    </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yasin Yel — Okul sistemleri, mobil uygulamalar ve web</title>
+<meta name="description" content="Yasin Yel — okullarda her gün kullanılan yönetim sistemleri, eğitim araçları ve App Store'da yayında olan mobil uygulamalar.">
+<link rel="icon" type="image/svg+xml" href="img/ikon.svg">
+<link rel="apple-touch-icon" href="img/ikon.png">
+<meta name="theme-color" content="#05070D">
+<meta property="og:title" content="Yasin Yel — Okul sistemleri, mobil uygulamalar ve web">
+<meta property="og:description" content="Okullarda her gün kullanılan yönetim sistemleri, eğitim araçları ve App Store'da yayında olan mobil uygulamalar.">
+<meta property="og:image" content="https://yasinyel.com/img/paylasim.jpg">
+<meta property="og:url" content="https://yasinyel.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="home.css?v=1">
 </head>
 <body>
-    <header class="topbar">
-        <div class="wrap topbar-inner">
-            <a href="#top" class="brand">Yasin&nbsp;Yel<span class="brand-dot"></span></a>
-            <nav class="nav" id="nav">
-                <a href="#gun">Okulda bir gün</a>
-                <a href="#uygulamalar">Uygulamalar</a>
-                <a href="#hakkimda">Hakkımda</a>
-                <a href="#iletisim">İletişim</a>
-            </nav>
-            <div class="topbar-actions">
-                <button class="icon-btn" id="themeBtn" aria-label="Temayı değiştir"><i class="fas fa-circle-half-stroke"></i></button>
-                <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menü"><i class="fas fa-bars"></i></button>
-            </div>
+<header class="topbar" id="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top" aria-label="Yasin Yel ana sayfa"><img src="img/logo-koyu.svg" alt="Yasin Yel" width="129" height="34"></a>
+    <nav class="nav" id="nav">
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#mobil">Mobil uygulamalar</a>
+      <a href="#gun">Okulda bir gün</a>
+      <a href="#urunler">Tüm ürünler</a>
+      <a href="#hakkinda">Hakkında</a>
+    </nav>
+    <a class="navcta" href="#iletisim">İletişime geçin</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menü" aria-expanded="false"><i class="fas fa-bars"></i></button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <header class="head">
+        <span class="pill"><b>Yeni</b> Kozu ve Footnote App Store'da</span>
+        <h1>Okulda, cepte ve masaüstünde <span class="grad">her gün çalışan</span> yazılımlar.</h1>
+        <p class="lead">Okullar için yönetim sistemleri, eğitim araçları ve mobil uygulamalar geliştiriyoruz. Tasarımdan kuruluma, yayından desteğe kadar tek elden.</p>
+        <div class="ctas"><a class="btn p" href="#urunler">Projeleri inceleyin</a><a class="btn g" href="#gun">Okulda bir gün <i class="fas fa-arrow-right"></i></a></div>
+      </header>
+      <div class="show" aria-hidden="true">
+        <div class="ph l"><img src="ogrenci-takip/ekran-ana.jpg" alt=""></div>
+        <div class="laptop"><div class="screen"><img src="img/kodlayalim.png" alt=""></div><div class="base"></div></div>
+        <div class="ph f"><img src="peregrin/kart-1.jpg" alt=""></div>
+        <div class="ph r"><img src="kozu/kart-1.jpg" alt=""></div>
+        <div class="chip c1"><img src="ogrenci-takip/ikon.png" alt=""><span>Öğrenci Takip<small>App Store · Eğitim</small></span></div>
+        <div class="chip c2"><img src="kozu/ikon.png" alt=""><span>Kozu<small>App Store · Finans</small></span></div>
+      </div>
+      <dl class="stats">
+        <div><dt id="statLive">15</dt><dd>Yayındaki ürün</dd></div>
+        <div><dt id="statSchool">7</dt><dd>Okul yönetim sistemi</dd></div>
+        <div><dt id="statStore">5</dt><dd>App Store uygulaması</dd></div>
+        <div><dt>10+</dt><dd>Yıl okulda, sahada</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="hizmetler">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="kicker">Hizmetler</p>
+        <h2>Fikirden yayına, kurulumdan desteğe.</h2>
+        <p class="sec-lead">Okulda yaşanan bir sorunu, her gün kullanılan bir yazılıma dönüştürüyoruz.</p>
+      </header>
+      <div class="services">
+        <article class="svc">
+          <span class="svc-ic"><i class="fas fa-school"></i></span>
+          <h3>Okul yönetim sistemleri</h3>
+          <p>Akıllı tahta kilidi, veli çağrısı, yoklama, kantin ve kıyafet satışı, anket ve bilgi işlem takibi. Okulun kendi düzenine göre.</p>
+        </article>
+        <article class="svc">
+          <span class="svc-ic"><i class="fab fa-apple"></i></span>
+          <h3>Mobil uygulamalar</h3>
+          <p>iPhone, iPad ve Mac için uygulamalar. Tasarım, geliştirme, App Store yayını ve güncellemeler.</p>
+        </article>
+        <article class="svc">
+          <span class="svc-ic"><i class="fas fa-globe"></i></span>
+          <h3>Web platformları</h3>
+          <p>Eğitim platformları, haber siteleri ve yönetim panelleri. Hızlı, mobil uyumlu ve yönetmesi kolay.</p>
+        </article>
+        <article class="svc">
+          <span class="svc-ic"><i class="fas fa-screwdriver-wrench"></i></span>
+          <h3>Kurulum ve destek</h3>
+          <p>Tahtalarda, laboratuvarda ve kapıda kurulum, kullanıcı eğitimi ve sürekli destek. Sorun olunca muhatap belli.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED: KODLAYALIM -->
+  <section class="section alt" id="one-cikan">
+    <div class="wrap featured">
+      <div class="feat-text">
+        <p class="kicker">Öne çıkan proje</p>
+        <h2>Kodlayalım</h2>
+        <p class="feat-sub">Anasınıfından liseye bilişim ve kodlama etkinlikleri.</p>
+        <p>Blokla çizim, kod okuma, algoritma, şifre kırma ve yapay zekâ gibi 27 etkinlik, 557'den fazla bölüm ve görev. Öğretmen sınıf açar, ödev verir ve öğrencilerinin ilerlemesini takip eder. İnternet olmadan da çalışır.</p>
+        <ul class="checks">
+          <li><i class="fas fa-check"></i> 27 etkinlik, 557'den fazla bölüm</li>
+          <li><i class="fas fa-check"></i> Anasınıfından liseye kademe kademe</li>
+          <li><i class="fas fa-check"></i> Öğretmen paneli ve ilerleme takibi</li>
+          <li><i class="fas fa-check"></i> İnternetsiz de çalışır</li>
+        </ul>
+        <a href="https://kodlayalim.com" target="_blank" rel="noopener" class="btn p">kodlayalim.com'u açın <i class="fas fa-arrow-up-right-from-square"></i></a>
+      </div>
+      <a href="https://kodlayalim.com" target="_blank" rel="noopener" class="feat-shot" aria-label="kodlayalim.com">
+        <div class="bar"><i></i><i></i><i></i><span>kodlayalim.com</span></div>
+        <img src="img/kodlayalim.png" alt="kodlayalim.com ana sayfası" loading="lazy">
+      </a>
+    </div>
+  </section>
+
+  <!-- MOBILE APPS -->
+  <section class="section" id="mobil">
+    <div class="wrap">
+      <header class="sec-head row">
+        <div>
+          <p class="kicker">Mobil uygulamalar</p>
+          <h2>App Store'da yayında.</h2>
         </div>
-    </header>
+        <p class="sec-lead">Hesap istemeyen, reklam göstermeyen, her gün açılan uygulamalar.</p>
+      </header>
+      <div class="mobile-row" id="mobileRow"></div>
+    </div>
+  </section>
 
-    <main id="top">
-        <!-- HERO -->
-        <section class="hero wrap">
-            <div class="hero-text">
-                <p class="eyebrow"><span class="pulse"></span> Bilişim Teknolojileri Öğretmeni · Isparta</p>
-                <h1>Bir okulun günlük işleyişini <em>yazılımla</em> kolaylaştırıyorum.</h1>
-                <p class="lead">
-                    10 yıldır sınıftayım. Öğretmenlikte gördüğüm her aksayan işi bir uygulamaya dönüştürüyorum:
-                    tahtaların kilidinden veli çağrısına, yoklamadan laboratuvar yönetimine kadar.
-                </p>
-                <div class="hero-cta">
-                    <a href="#uygulamalar" class="btn btn-primary">Uygulamaları gör <i class="fas fa-arrow-down"></i></a>
-                    <a href="#iletisim" class="btn btn-ghost">İletişime geç</a>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <div class="app-wall" id="appWall" aria-label="Uygulamalarım"></div>
-                <div class="float-chip chip-a"><i class="fas fa-circle"></i> <span id="liveCount">12</span> uygulama yayında</div>
-                <div class="float-chip chip-b"><i class="fas fa-code"></i> Web · Mobil · Masaüstü</div>
-            </div>
-        </section>
+  <!-- A DAY AT SCHOOL -->
+  <section class="section alt" id="gun">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="kicker">Okulda bir gün</p>
+        <h2>Sabah zilinden akşam çıkışına, her saatte bir sistem çalışıyor.</h2>
+      </header>
+      <ol class="timeline" id="timeline"></ol>
+    </div>
+  </section>
 
-        <section class="wrap">
-            <dl class="stats">
-                <div><dt>8</dt><dd>Okulda her gün kullanılan sistem</dd></div>
-                <div><dt>10+</dt><dd>Yıl öğretmenlik deneyimi</dd></div>
-                <div><dt>4</dt><dd>Platform: web, mobil, masaüstü, kiosk</dd></div>
-                <div><dt>1</dt><dd>Geliştirici — tasarımdan yayına</dd></div>
-            </dl>
-        </section>
-
-        <!-- A DAY AT SCHOOL -->
-        <section class="section" id="gun">
-            <div class="wrap">
-                <header class="section-head">
-                    <p class="kicker">01 — Okulda bir gün</p>
-                    <h2>Sabah zilinden akşam çıkışına, her saatte bir uygulama çalışıyor.</h2>
-                </header>
-                <ol class="timeline" id="timeline"></ol>
-            </div>
-        </section>
-
-        <!-- FEATURED -->
-        <section class="section section-alt" id="one-cikan">
-            <div class="wrap featured">
-                <div class="featured-text">
-                    <p class="kicker">Öne çıkan proje</p>
-                    <h2>Kodlayalım</h2>
-                    <p class="featured-sub">Anasınıfından liseye bilişim ve kodlama etkinlikleri.</p>
-                    <p>
-                        Blokla çizim, kod okuma, algoritma, şifre kırma ve yapay zekâ gibi 27 etkinlik, 557'den fazla
-                        bölüm ve görev. Öğretmen sınıf açar, ödev verir ve öğrencilerinin ilerlemesini takip eder.
-                        İnternet olmadan da çalışır.
-                    </p>
-                    <ul class="checks">
-                        <li><i class="fas fa-check"></i> 27 etkinlik, 557'den fazla bölüm</li>
-                        <li><i class="fas fa-check"></i> Anasınıfından liseye kademe kademe</li>
-                        <li><i class="fas fa-check"></i> Öğretmen paneli ve ilerleme takibi</li>
-                        <li><i class="fas fa-check"></i> İnternetsiz de çalışır</li>
-                    </ul>
-                    <div class="tech-row"><span>HTML</span><span>JavaScript</span></div>
-                    <a href="https://kodlayalim.com" target="_blank" rel="noopener" class="btn btn-primary featured-btn">kodlayalim.com'u aç <i class="fas fa-arrow-up-right-from-square"></i></a>
-                </div>
-                <a href="https://kodlayalim.com" target="_blank" rel="noopener" class="featured-shot">
-                    <img src="img/kodlayalim.png" alt="kodlayalim.com ana sayfası" loading="lazy">
-                </a>
-            </div>
-        </section>
-
-        <!-- APPS -->
-        <section class="section" id="uygulamalar">
-            <div class="wrap">
-                <header class="section-head section-head-row">
-                    <div>
-                        <p class="kicker">02 — Uygulamalar</p>
-                        <h2>Geliştirdiğim her şey</h2>
-                    </div>
-                    <div class="filters" id="filters" role="tablist">
-                        <button class="filter is-active" data-filter="all">Tümü</button>
-                        <button class="filter" data-filter="web">Web</button>
-                        <button class="filter" data-filter="desktop">Masaüstü</button>
-                        <button class="filter" data-filter="mobile">Mobil</button>
-                    </div>
-                </header>
-                <div class="app-grid" id="appGrid"></div>
-            </div>
-        </section>
-
-        <!-- ABOUT -->
-        <section class="section section-alt" id="hakkimda">
-            <div class="wrap about">
-                <div>
-                    <p class="kicker">03 — Hakkımda</p>
-                    <h2>Önce öğretmenim, sonra geliştirici.</h2>
-                    <p>
-                        10 yıldır özel bir eğitim kurumunda <strong>Bilişim Teknolojileri Öğretmeni</strong> olarak çalışıyorum.
-                        Yazılımlarımın çıkış noktası hep aynı: okulda her gün yaşanan, kâğıtla ya da telefonla çözülmeye
-                        çalışılan bir sorun.
-                    </p>
-                    <p>
-                        Web tarafında React, Next.js ve Vite; mobilde React Native ve Expo; masaüstünde C# ve .NET ile
-                        geliştiriyorum. Veriyi Firebase ile tutuyor, uygulamaları Vercel üzerinden yayınlıyorum.
-                        Fikirden kuruluma kadar tüm süreci kendim yürütüyorum.
-                    </p>
-                </div>
-                <div class="skills">
-                    <div class="skill-group">
-                        <h3><i class="fas fa-globe"></i> Web</h3>
-                        <p><span>React</span><span>Next.js</span><span>Vite</span><span>TypeScript</span></p>
-                    </div>
-                    <div class="skill-group">
-                        <h3><i class="fas fa-mobile-screen"></i> Mobil</h3>
-                        <p><span>React Native</span><span>Expo</span><span>Xcode</span><span>App Store Connect</span><span>RevenueCat</span></p>
-                    </div>
-                    <div class="skill-group">
-                        <h3><i class="fas fa-desktop"></i> Masaüstü</h3>
-                        <p><span>C# / .NET</span><span>Windows Forms</span><span>WebView2</span><span>C / C++</span></p>
-                    </div>
-                    <div class="skill-group">
-                        <h3><i class="fas fa-database"></i> Veri & Altyapı</h3>
-                        <p><span>Firestore</span><span>SQL</span><span>Git & GitHub</span></p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- CONTACT -->
-        <section class="section" id="iletisim">
-            <div class="wrap contact">
-                <p class="kicker">04 — İletişim</p>
-                <h2>Okulunuz için bir fikriniz mi var?</h2>
-                <p class="lead">Bir proje, iş birliği ya da sadece bir soru — yazmanız yeterli.</p>
-                <a href="mailto:yasinyel32@gmail.com" class="btn btn-primary btn-lg"><i class="fas fa-envelope"></i> yasinyel32@gmail.com</a>
-                <div class="socials">
-                    <a href="https://github.com/yasinyel" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://linkedin.com/in/yasinyel" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://instagram.com/_yasinyel" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                    <a href="https://x.com/rockimist" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-x-twitter"></i></a>
-                    <a href="https://www.youtube.com/@rockimist35" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-                    <a href="https://open.spotify.com/intl-tr/artist/2dzCg9V9SfBMUvXXTz2zcD" target="_blank" rel="noopener" aria-label="Spotify"><i class="fab fa-spotify"></i></a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="wrap footer-inner">
-            <p>© <span id="year">2026</span> Yasin Yel</p>
-            <nav>
-                <a href="privacy.html">Gizlilik</a>
-                <a href="terms.html">Kullanım Koşulları</a>
-                <a href="support.html">Destek</a>
-            </nav>
+  <!-- ALL PRODUCTS -->
+  <section class="section" id="urunler">
+    <div class="wrap">
+      <header class="sec-head row">
+        <div>
+          <p class="kicker">Tüm ürünler</p>
+          <h2>Geliştirdiğimiz her şey.</h2>
         </div>
-    </footer>
+        <div class="filters" id="filters" role="group" aria-label="Platforma göre süz">
+          <button class="filter on" data-filter="all" aria-pressed="true">Tümü</button>
+          <button class="filter" data-filter="web" aria-pressed="false">Web</button>
+          <button class="filter" data-filter="desktop" aria-pressed="false">Masaüstü</button>
+          <button class="filter" data-filter="mobile" aria-pressed="false">Mobil</button>
+        </div>
+      </header>
+      <div class="grid" id="appGrid"></div>
+    </div>
+  </section>
 
-    <dialog class="app-dialog" id="appDialog">
-        <button class="icon-btn dialog-close" id="dialogClose" aria-label="Kapat"><i class="fas fa-xmark"></i></button>
-        <div id="dialogBody"></div>
-    </dialog>
+  <!-- ABOUT -->
+  <section class="section alt" id="hakkinda">
+    <div class="wrap about">
+      <div>
+        <p class="kicker">Hakkında</p>
+        <h2>Önce öğretmen, sonra geliştirici.</h2>
+        <p>Yasin Yel, 10 yılı aşkın süredir sınıfta olan bir Bilişim Teknolojileri Öğretmeni. Geliştirdiğimiz yazılımların çıkış noktası hep aynı: okulda her gün yaşanan, kâğıtla ya da telefonla çözülmeye çalışılan bir sorun.</p>
+        <p>Bu yüzden ürünlerimiz masa başında değil, sahada şekilleniyor. Fikirden tasarıma, geliştirmeden kuruluma ve desteğe kadar tüm süreci tek elden yürütüyoruz.</p>
+      </div>
+      <div class="skills">
+        <div class="sk"><h3><i class="fas fa-globe"></i> Web</h3><p><span>React</span><span>Next.js</span><span>Vite</span><span>TypeScript</span></p></div>
+        <div class="sk"><h3><i class="fas fa-mobile-screen"></i> Mobil</h3><p><span>React Native</span><span>Expo</span><span>Xcode</span><span>App Store Connect</span></p></div>
+        <div class="sk"><h3><i class="fas fa-desktop"></i> Masaüstü</h3><p><span>C# / .NET</span><span>Windows Forms</span><span>WebView2</span></p></div>
+        <div class="sk"><h3><i class="fas fa-database"></i> Veri ve altyapı</h3><p><span>Firestore</span><span>SQL</span><span>Git</span></p></div>
+      </div>
+    </div>
+  </section>
 
-    <script src="apps.js"></script>
-    <script src="main.js"></script>
+  <!-- CONTACT -->
+  <section class="section" id="iletisim">
+    <div class="wrap">
+      <div class="contact">
+        <img class="contact-mark" src="img/ikon.svg" alt="" width="72" height="72">
+        <h2>Okulunuz için bir fikriniz mi var?</h2>
+        <p class="sec-lead">Bir proje, iş birliği ya da sadece bir soru. Yazmanız yeterli.</p>
+        <a href="mailto:yasinyel32@gmail.com" class="btn p lg"><i class="fas fa-envelope"></i> yasinyel32@gmail.com</a>
+        <div class="socials">
+          <a href="https://github.com/yasinyel" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/in/yasinyel" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://instagram.com/_yasinyel" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://x.com/rockimist" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+          <a href="https://www.youtube.com/@rockimist35" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-in">
+    <img src="img/logo-koyu.svg" alt="Yasin Yel" width="110" height="29">
+    <nav><a href="hikaye/">Hikâye</a><a href="privacy.html">Gizlilik</a><a href="terms.html">Kullanım Koşulları</a><a href="support.html">Destek</a></nav>
+    <p>© <span id="year">2026</span> Yasin Yel</p>
+  </div>
+</footer>
+
+<dialog class="dlg" id="appDialog">
+  <button class="dlg-close" id="dialogClose" aria-label="Kapat"><i class="fas fa-xmark"></i></button>
+  <div id="dialogBody"></div>
+</dialog>
+
+<script src="apps.js"></script>
+<script src="main.js?v=5"></script>
 </body>
 </html>
