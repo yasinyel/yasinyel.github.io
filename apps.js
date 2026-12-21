@@ -4,6 +4,7 @@
 // phones: mobil uygulamalar için iki dikey telefon ekran görüntüsü
 // category: 'Eğitim' | 'Okul yönetimi' | 'Spor' | 'Finans' | 'Haber' | 'Oyun'
 // appStore: App Store bağlantısı (varsa)
+// iconText: simge yerine kısa yazı (ikon duvarında)
 // poster: tam ekran hikaye afişi (hikaye sayfasında tek başına gösterilir)
 const APPS = [
     {
@@ -137,6 +138,7 @@ const APPS = [
         status: 'active',
         color: '#d9412f',
         icon: 'fa-file-pdf',
+        iconText: 'PDF',
         description: 'Öğretmenlerin ders materyali, sınav ve çalışma kâğıtlarını hızlıca hazırlamasını sağlayan ücretsiz PDF editörü. PDF\'lerden bölgeleri kesip birleştirme, üzerine yazma, çizme, vurgulama ve filigran kaldırma; tamamı tarayıcıda çalışır, dosyalar sunucuya gönderilmez.',
         features: ['Kes & birleştir', 'Yaz & çiz', 'Filigran kaldırma', 'Çalışma sayfası', 'Bulut kayıt', 'Mobil uyumlu'],
         tech: ['Next.js', 'React', 'TypeScript'],

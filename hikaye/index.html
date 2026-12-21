@@ -7,7 +7,7 @@
     <meta name="description" content="Yasin Yel'in geliştirdiği uygulamalar, her biri tek ekranda.">
     <meta property="og:title" content="Yasin Yel — Uygulamalarım">
     <meta property="og:description" content="Okul sistemlerinden App Store uygulamalarına, geliştirdiğim her şey tek tek.">
-    <meta property="og:image" content="https://yasinyel.com/assets/profile.jpg">
+    <meta property="og:image" content="https://yasinyel.com/img/paylasim.jpg">
     <meta name="theme-color" content="#0c111b">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,7 +49,7 @@
         .bar { flex: 1; height: max(2px, 0.7cqw); border-radius: 99px; background: rgba(255,255,255,0.3); overflow: hidden; }
         .bar i { display: block; height: 100%; width: 0; background: #fff; }
         .head { display: flex; align-items: center; gap: 2.4cqw; margin-top: 3cqw; }
-        .head img { width: 8.5cqw; height: 8.5cqw; border-radius: 50%; object-fit: cover; border: 2px solid rgba(255,255,255,0.85); }
+        .head .mono { width: 8.5cqw; height: 8.5cqw; border-radius: 50%; display: grid; place-items: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 3.3cqw; background: rgba(255,255,255,0.18); border: 2px solid rgba(255,255,255,0.85); }
         .head b { font-size: 3.6cqw; font-weight: 600; }
         .head span { font-size: 3.2cqw; opacity: 0.7; }
         .head .tools { margin-left: auto; display: flex; gap: 1.5cqw; pointer-events: auto; }
@@ -104,7 +104,11 @@
 
         /* Intro & outro */
         .intro, .outro { justify-content: center; align-items: center; text-align: center; }
-        .intro .avatar { width: 46cqw; height: 46cqw; border-radius: 50%; object-fit: cover; border: 1.4cqw solid rgba(255,255,255,0.9); box-shadow: 0 4cqw 14cqw rgba(0,0,0,0.45); margin-bottom: 7cqw; }
+        /* Intro: wall of app icons instead of a photo */
+        .intro .wall { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.4cqw; width: 62cqw; padding: 3.6cqw; border-radius: 7cqw; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25); box-shadow: 0 4cqw 14cqw rgba(0,0,0,0.35); margin-bottom: 8cqw; }
+        .intro .wall .t { aspect-ratio: 1; border-radius: 24%; display: grid; place-items: center; overflow: hidden; font-size: 5cqw; color: #fff; background: linear-gradient(135deg, color-mix(in srgb, var(--c) 80%, #fff), var(--c)); }
+        .intro .wall .t img { width: 100%; height: 100%; object-fit: cover; }
+        .intro .wall .t .txt { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 3.6cqw; letter-spacing: 0.02em; }
         .intro h1 { font-size: 13cqw; }
         .intro .role { font-size: 4.4cqw; opacity: 0.85; margin: 3cqw 0 6cqw; line-height: 1.4; }
         .intro .lead { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 6.4cqw; line-height: 1.2; max-width: 80cqw; }
@@ -141,7 +145,7 @@
         <div class="top">
             <div class="bars" id="bars"></div>
             <div class="head">
-                <img src="../assets/profile.jpg" alt="">
+                <span class="mono" aria-hidden="true">YY</span>
                 <div><b>Yasin Yel</b> <span id="counter"></span></div>
                 <div class="tools">
                     <button id="soundBtn" aria-label="Sesi aç" hidden><i class="fas fa-volume-xmark"></i></button>
@@ -218,7 +222,7 @@
 
         const intro = `
             <section class="slide intro" style="--c:#1d4ed8">
-                <img class="avatar" src="../assets/profile.jpg" alt="Yasin Yel">
+                <div class="wall avatar" aria-hidden="true">${APPS.slice(0, 16).map(a => `<span class="t" style="--c:${a.color}">${a.appIcon ? `<img src="${rel(a.appIcon)}" alt="">` : a.iconText ? `<b class="txt">${esc(a.iconText)}</b>` : `<i class="fas ${a.icon}"></i>`}</span>`).join('')}</div>
                 <h1>Yasin Yel</h1>
                 <p class="role">Bilişim Teknolojileri Öğretmeni<br>Yazılım Geliştirici</p>
                 <p class="lead">Eğitimden spora, okul sistemlerinden oyunlara: <em>${live} uygulama</em> yayında.</p>

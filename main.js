@@ -53,6 +53,19 @@ grid.innerHTML = APPS.map(app => `
         </div>
     </button>`).join('');
 
+// Hero: wall of app icons (a tap opens that app's details)
+const wall = document.getElementById('appWall');
+if (wall) {
+    wall.innerHTML = APPS.slice(0, 16).map(app => `
+        <button class="wall-tile" data-id="${app.id}" style="--c:${app.color}" title="${esc(app.name)}" aria-label="${esc(app.name)}">
+            ${app.appIcon ? `<img src="${app.appIcon}" alt="">` : app.iconText ? `<b class="wall-text">${esc(app.iconText)}</b>` : `<i class="fas ${app.icon}"></i>`}
+        </button>`).join('');
+    wall.addEventListener('click', e => {
+        const tile = e.target.closest('.wall-tile');
+        if (tile) openApp(tile.dataset.id);
+    });
+}
+
 // Hero chip: number of live apps, kept in sync with the list
 const liveCount = document.getElementById('liveCount');
 if (liveCount) liveCount.textContent = APPS.filter(a => a.status === 'active').length;

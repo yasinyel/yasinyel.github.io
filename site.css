@@ -145,16 +145,29 @@ h2 { font-size: clamp(1.8rem, 3.6vw, 2.8rem); font-weight: 700; max-width: 22ch;
 .hero-cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 34px; }
 
 .hero-visual { position: relative; justify-self: center; width: min(380px, 100%); }
-.photo-frame {
-    aspect-ratio: 4 / 5;
+/* Hero: a wall of app icons, built from apps.js */
+.app-wall {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px;
+    padding: 22px;
     border-radius: 28px;
-    overflow: hidden;
-    background: var(--bg-alt);
+    background: var(--surface);
+    border: 1px solid var(--line);
     box-shadow: var(--shadow-lg);
     transform: rotate(2deg);
-    border: 6px solid var(--surface);
 }
-.photo-frame img { width: 100%; height: 100%; object-fit: cover; }
+.wall-tile {
+    aspect-ratio: 1; border-radius: 24%;
+    display: grid; place-items: center;
+    background: linear-gradient(135deg, color-mix(in srgb, var(--c) 80%, #fff), var(--c));
+    color: #fff; font-size: 1.5rem;
+    overflow: hidden;
+    box-shadow: 0 6px 14px color-mix(in srgb, var(--c) 35%, transparent);
+    transition: transform 0.2s;
+}
+.wall-tile img { width: 100%; height: 100%; object-fit: cover; }
+.wall-tile .wall-text { font-family: var(--display); font-weight: 800; font-size: 1.05rem; letter-spacing: 0.02em; }
+.wall-tile:hover { transform: translateY(-4px) scale(1.05); }
+.wall-tile:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .float-chip {
     position: absolute;
     display: flex; align-items: center; gap: 8px;
@@ -165,9 +178,9 @@ h2 { font-size: clamp(1.8rem, 3.6vw, 2.8rem); font-weight: 700; max-width: 22ch;
     white-space: nowrap;
 }
 .float-chip i { color: var(--accent); }
-.chip-a { left: -28px; bottom: 16%; }
+.chip-a { left: -18px; bottom: -22px; }
 .chip-a i { color: var(--live); font-size: 0.55rem; }
-.chip-b { right: -20px; top: 10%; }
+.chip-b { right: -14px; top: -22px; }
 
 /* ===== STATS ===== */
 .stats {
@@ -443,8 +456,8 @@ h2 { font-size: clamp(1.8rem, 3.6vw, 2.8rem); font-weight: 700; max-width: 22ch;
     .menu-btn { display: grid; }
     .hero { grid-template-columns: 1fr; padding-top: 40px; }
     .hero-visual { order: -1; width: min(260px, 70%); }
-    .chip-a { left: -16px; }
-    .chip-b { right: -16px; }
+    .chip-a { left: -8px; }
+    .chip-b { right: -8px; }
     .stats { grid-template-columns: repeat(2, 1fr); row-gap: 24px; }
     .stats > div:nth-child(3) { border-left: 0; padding-left: 0; }
     .featured, .about { grid-template-columns: 1fr; }
